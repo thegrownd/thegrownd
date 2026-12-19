@@ -106,7 +106,7 @@ I also develop **TeknoNalar**, a platform focused on technology education, analy
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=thegrownd&bg_color=0f172a&color=cbd5e1&line=22d3ee&point=67e8f9&area=true&area_color=0e7490&hide_border=true&radius=10&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=thegrownd&bg_color=0f172a&color=cbd5e1&line=22d3ee&point=67e8f9&area=true&area_color=0e7490&hide_border=true&radius=10&custom_title=Contribution%20Activity" alt="" />
 
 </div>
 
