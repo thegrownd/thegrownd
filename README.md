@@ -65,12 +65,25 @@ I also develop **TeknoNalar**, a platform focused on technology education, analy
 
 ## 🚀 Featured Projects
 
+## 🚀 Featured Projects
+
 <div align="center">
 
-<a href="https://github.com/thegrownd/Tekno-Nalar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=Tekno-Nalar&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="Tekno-Nalar repository" /></a>
-<a href="https://github.com/thegrownd/lms-umm-prd-ux-skill"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=lms-umm-prd-ux-skill&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="LMS UMM PRD and UX Skill repository" /></a>
-<a href="https://github.com/thegrownd/AI-Tic-Tac-Toe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=AI-Tic-Tac-Toe&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="AI Tic Tac Toe repository" /></a>
-<a href="https://github.com/thegrownd/market_digital"><img src="&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="AI Tic Tac Toe repository" /></a>
+<a href="https://github.com/thegrownd/Tekno-Nalar">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=Tekno-Nalar&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="Tekno-Nalar repository" />
+</a>
+
+<a href="https://github.com/thegrownd/lms-umm-prd-ux-skill">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=lms-umm-prd-ux-skill&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="LMS UMM PRD UX Skill repository" />
+</a>
+
+<a href="https://github.com/thegrownd/AI-Tic-Tac-Toe">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=AI-Tic-Tac-Toe&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="AI Tic Tac Toe repository" />
+</a>
+
+<a href="https://github.com/thegrownd/market_digital">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=market_digital&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="Market Digital repository" />
+</a>
 
 </div>
 
