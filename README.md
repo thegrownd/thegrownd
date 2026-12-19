@@ -52,7 +52,7 @@ I'm **Yazid**, an Informatics student at **Universitas Muhammadiyah Malang** in 
 
 <div align="center">
 
-*Thanks for stopping by — explore my repositories or say hello!*
+*Thanks for stopping by explore my repositories or say hello!*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:0f172a&height=100&section=footer" alt="" />
 
