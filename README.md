@@ -120,19 +120,6 @@ I also develop **TeknoNalar**, a platform focused on technology education, analy
 
 </div>
 
----
-
-## 🔗 Connect with Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/mynetwork/grow/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0e7490?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/@TeknoNalar-b3y"><img src="https://img.shields.io/badge/YouTube-TeknoNalar-0e7490?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="mailto:thegrownd17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://prof.teknonalar.my.id/"><img src="https://img.shields.io/badge/Website-My%20CV-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-
-</div>
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=00FF41&center=true&vCenter=true&width=600&height=40&lines=Thanks+for+visiting+my+profile!;Explore+my+repositories+or+say+hello.;Always+learning.+Always+building." alt="Closing message" />
