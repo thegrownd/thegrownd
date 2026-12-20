@@ -65,8 +65,6 @@ I also develop **TeknoNalar**, a platform focused on technology education, analy
 
 ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
-
 <div align="center">
 
 <a href="https://github.com/thegrownd/Tekno-Nalar">
