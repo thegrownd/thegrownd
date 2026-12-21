@@ -80,7 +80,7 @@ I also develop **TeknoNalar**, a platform focused on technology education, analy
 </a>
 
 <a href="https://github.com/thegrownd/Neurote">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=market_digital&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="Market Digital repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegrownd&repo=market_digital&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=22d3ee&text_color=e2e8f0&border_radius=12" alt="Neurote" />
 </a>
 
 </div>
