@@ -86,7 +86,7 @@ I also develop **TeknoNalar**, a platform focused on technology education, analy
 </div>
 
 ---
-
+## stats
 ## 📊 GitHub Stats & Trophies
 
 <div align="center">
